@@ -8,7 +8,7 @@
 Contact:
   
 Email: sawantsukumar@gmail.com
-<img align="right" hspace="180" width="380" src="https://github.com/user-attachments/assets/e440a23c-b564-4ac3-a6a8-1bac33e00d3c" />
+<!-- <img align="right" hspace="180" width="380" src="https://github.com/user-attachments/assets/e440a23c-b564-4ac3-a6a8-1bac33e00d3c" /> -->
 
 linkedin: Sukumar Sawant
 
