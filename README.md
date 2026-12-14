@@ -26,4 +26,6 @@ Twitter(x): @18yearodd
 <a href="https://discordapp.com/users/1167047110655483935"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" height="30"/></a>
 </p>
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W2X02CB38H)
+<a href="https://buymeacoffee.com/sukumarsawant" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="32">
+</a>
